@@ -29,3 +29,5 @@ ACADEX is a student academic performance monitoring and analysis dashboard built
 
 ## Project Purpose
 ACADEX aims to go beyond marks by identifying students who may need academic support and helping educators make data-informed decisions.
+
+https://acadex-student-dashboard.streamlit.app/
